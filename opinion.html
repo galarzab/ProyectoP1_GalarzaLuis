@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>GalarzaL_ProyectoP1</title>
+        <!--Google Fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+        <!--Para precargar el css-->
+        <link rel="preload" href="css/estilos.css" as="style" />
+
+        <!--Css-->
+        <link  href="css/estilos.css" rel="stylesheet"> 
+    </head>
+
+    <body>
+        <header class="fondo-header">
+            <h1 class="titulo">
+                PELICULA FAVORITA - <span>SPIDERMAN: NO WAY HOME</span> 
+            </h1>
+        </header>    
+
+        <div class="nav-bg">
+            <nav class="navegacion-principal contenedor">
+                <a href="index.html">INICIO</a>
+                <a href="nuevapelicula.html">NUEVA PELICULA</a>
+                <a href="opinion.html">OPINION</a>
+            </nav>
+        </div>
+
+        <main class="sombra">
+            <section>
+                <h2 class="h2-opinion">¿Quieres darnos tu opinion acerca de la nueva película?</h2>
+                <form class="formulario">
+                    <fieldset>
+                        <legend>¡Contactanos!</legend>
+                        <div class="contenedor-campos">
+                            <div class="campo">
+                                <label>Nombre</label>
+                                <input class="input-text nombre"
+                                id="nombre"
+                                type="text"
+                                placeholder="Ingrese su nombre"/>
+                            </div>
+                            <div class="campo">
+                                <label>Correo</label>
+                                <input class="input-text email" 
+                                id="email"
+                                type="email"
+                                placeholder="Ingrese correo electrónico"/>
+                            </div>
+                            <div class="campo">
+                                <label>Teléfono</label>
+                                <input class="input-text telefono"
+                                id="telefono"
+                                type="tel"
+                                placeholder="Ingrese su número de teléfono"/>
+                            </div>
+                            <div class="campo">
+                                <label>Mensaje</label>
+                                <textarea class="input-text mensaje" 
+                                id="mensaje"
+                                placeholder="Escriba su mensaje"></textarea>
+                            </div>
+                        </div>
+                        <div class="enviar">
+                            <input class="boton boton-formulario" 
+                            type="submit" 
+                            value="Enviar">
+                        </div>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Todos los derechos reservados © Luis Galarza</p>
+        </footer>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>
